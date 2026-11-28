@@ -12,7 +12,7 @@
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Ollin: Talking Oracle Trick for iPhone</title>
-    <meta name="description" content="A friend asks a question out loud, the dial turns, and Ollin speaks the answer in a deep voice. Only you know why it always gets it right. A talking oracle party trick for iPhone.">
+    <meta name="description" content="A friend asks a question out loud, the dial turns, and Ollin speaks the answer. Only you know why it&#x27;s always right. A talking oracle party trick for iPhone.">
     <meta name="theme-color" content="#050403">
     <meta name="apple-itunes-app" content="app-id=6759269358">
 
@@ -36,17 +36,48 @@
     <link rel="stylesheet" href="style.css?v=20261107b">
 
     <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Ollin: Talking Oracle Trick",
-        "alternateName": "The Ollin Tuner",
-        "operatingSystem": "iOS",
-        "applicationCategory": "EntertainmentApplication",
-        "url": "https://ollintuner.com/",
-        "downloadUrl": "https://apps.apple.com/us/app/the-ollin-tuner/id6759269358",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
-    }
+{
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://ollintuner.com/#org",
+            "name": "The Peninsular Company, LLC",
+            "url": "https://ollintuner.com/",
+            "logo": "https://ollintuner.com/apple-touch-icon.png",
+            "email": "contact@ollintuner.com",
+            "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "customer support",
+                "email": "contact@ollintuner.com",
+                "url": "https://ollintuner.com/support.html"
+            }
+        },
+        {
+            "@type": "MobileApplication",
+            "name": "Ollin: Talking Oracle Trick",
+            "alternateName": "The Ollin Tuner",
+            "operatingSystem": "iOS",
+            "applicationCategory": "EntertainmentApplication",
+            "url": "https://ollintuner.com/",
+            "image": "https://ollintuner.com/og-image.png",
+            "inLanguage": [
+                "en",
+                "es-MX"
+            ],
+            "downloadUrl": "https://apps.apple.com/app/id6759269358",
+            "installUrl": "https://apps.apple.com/app/id6759269358",
+            "publisher": {
+                "@id": "https://ollintuner.com/#org"
+            },
+            "offers": {
+                "@type": "Offer",
+                "price": "0",
+                "priceCurrency": "USD"
+            }
+        }
+    ]
+}
     </script>
 </head>
 <body>
@@ -291,7 +322,7 @@
                 <a href="terms.html">Terms of Use</a>
                 <a href="support.html">Support</a>
                 <a href="https://apps.apple.com/us/app/the-ollin-tuner/id6759269358">App Store</a>
-                <a href="mailto:contact@ollintuner.com">Contact</a>
+                <!--email_off--><a href="mailto:contact@ollintuner.com">Contact</a><!--/email_off-->
             </div>
             <a href="https://joelint.com" class="footer-maker" aria-label="Joe Lint"><img src="images/joe-lint-signature.svg" alt="Joe Lint" width="78" height="29"></a>
             <p class="copyright">&copy; <!--pc:year-->2026<!--/pc:year--> Ollin: Talking Oracle Trick. For entertainment purposes only.</p>
